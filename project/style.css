@@ -1,0 +1,215 @@
+css*{margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+ }
+body {
+    background-color: #ddd8d2;
+    color: #181616;
+    direction: rtl; 
+    font-size: 25px;
+    text-align: right;
+}
+header {
+    background-color: #fff;
+    padding: 25px 5%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #cf4a74; 
+}
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-size: 16px;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+nav a:hover,
+nav a.cart-link {
+    color: #cf4a74;
+}
+.hero-section {
+    height: 550px;
+    background: url('images/flowers_sa.jpg') no-repeat center center/cover;
+background-size: cover;
+background-position:center;
+background-repeat: no-repeat;
+background-color: #f7f7f7;
+padding: 0;
+margin: 0;
+overflow: flex;
+   
+}
+
+
+.hero-content {
+    background-color: transparent; 
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 500px;
+}
+.hero-content p {
+    font-size: 60px;
+line-height: 3.8px
+
+}
+.hero-content h1 {
+    font-size: 70em;
+    color: #cf4a74;
+    margin-bottom: 10px;
+}
+.hero-content h2 {
+    font-size: 18px;
+    color: #cf4a74;
+    margin-bottom: 25px;
+}
+
+.image-box {
+    background-color: transparent;
+    position: relative;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    float: left;
+  height: 100%;
+  width: 100%;
+  max-height: none;         /* مش كامل الصفحة */
+object-fit: contain;
+overflow:hidden;
+  display:none;
+}
+.shop-btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #444;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 15px;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+.shop-btn:hover {
+    background-color: #cf4a74;
+}
+.products-section {
+    color: #cf4a74 ;
+    padding: 60px 5%;
+    text-align: center;
+}
+.section-title {
+    font-size: 2.5em;
+    color: #cf4a74;
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+}
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 30px;
+}
+.product-card {
+    background-color: #181616;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 20px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+.product-card img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.product-card h3 {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+    color: #fff;
+}
+.product-card .price {
+    color: #cf4a74;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.buy-btn {
+    background-color: #181616;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.buy-btn:hover {
+    background-color: #cf4a74;
+}
+
+.contact-section {
+    padding: 50px 5%;
+    background-color: #fff;
+    text-align: center;
+}
+.contact-title {
+    color: #cf4a74; 
+}
+.contact-form {
+    max-width: none;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    text-align: right;
+    .contact-form textarea {
+    resize: vertical;
+}
+}
+#cart-items {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 15px;
+}
+#cart-items li {
+    padding: 8px 0;
+    border-bottom: 1px dotted #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cart-total {
+    margin-top: 10px;
+    font-size: 1.1em;
+    padding: 10px 0;
+    border-top: 2px solid #cf4a74;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #181616;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}

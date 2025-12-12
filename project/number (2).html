@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flower shop - متجر الزهور</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Flower Shop</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#" class="cart-link">Cart (0)</a>
+        </nav>
+    </header>
+
+  <div id="cart-dropdown">
+    <h3>🛒 Your Shopping Cart</h3>
+    <ul id="cart-items">
+        <li class="empty-message">Your cart is empty.</li>
+    </ul>
+    <div class="cart-total">
+        <strong>Total:</strong> <span id="cart-total-amount">$0.00</span>
+    </div>
+    <button onclick="location.href='#pay-now'">Proceed to Checkout</button>
+  </div>
+  <div class="hero-section">
+            <h1>أزهار الكاميليا</h1>
+            <p>    "الزهور ليست مجرد جمال عابر، بل هي لغة صامتة تعبّر عن الفرح والمحبة والاهتمام. من هنا جاءت فكرة متجرنا، لنقدم باقات تحمل معنى،
+                  وتمنح لحظاتكم لمسة رقيقة من الأناقة والدفء. نسعى لأن يكون متجرنا وجهتكم الأولى لكل مناسبة
+                 تحتاج إلى ورد يشعر القلب قبل العين.</p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+             <div class="image-box"> 
+                <img src="images/flowers_sa.jpg" >
+        </div>
+    </div>
+
+    <section id="products" class="products-section">
+       
+        <h2 class="section-title">Lastest Products</h2>
+        <div class="products-grid">
+            
+            <div class="product-card">
+                <img src="images/white_camellia flowers.jpg" alt="white_camellia">
+                <h3>white_camellia</h3>
+                <p class="price">$150.00</p>
+                <button class="buy-btn" data-product="white_camellia">Buy Now</button>
+            </div>
+            
+            <div class="product-card">
+                <img src="images/red_camellia flowers.jpg" alt="red_camellia">
+                <h3>red_camellia</h3>
+                <p class="price">$100.00</p>
+                <button class="buy-btn" data-product="red_camellia">Buy Now</button>
+            </div>
+            
+            <div class="product-card">
+                <img src="images/purple_camellia flowers.jpg" alt="purple_camellia">
+                <h3>purple_camellia</h3>
+                <p class="price">$95.00</p>
+                <button class="buy-btn" data-product="purple_camellia">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="images/yellow_camellia flowers.jpg" alt="yellow_camellia">
+                <h3>yellow_camellia</h3>
+                <p class="price">$120.00</p>
+                <button class="buy-btn" data-product="yellow_camellia">Buy Now</button>
+            </div>
+<div class="product-card">
+                <img src="images/blue_camellia flowers.jpg" alt="blue_camellia">
+                <h3>blue_camellia</h3>
+                <p class="price">$100.00</p>
+                <button class="buy-btn" data-product="blue_camellia">Buy Now</button>
+            </div>
+<div class="product-card">
+                <img src="images/pink_camellia flowers.jpg" alt="pink_camellia">
+                <h3>pink_camellia</h3>
+                <p class="price">$40.00</p>
+                <button class="buy-btn" data-product="pink_camellia">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="images/orange_camellia flowers.jpg" alt="orange_camellia">
+                <h3>orange_camellia</h3>
+                <p class="price">$60.00</p>
+                <button class="buy-btn" data-product="orange_camellia">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="images/multi colored_camellia flowers.jpg" alt="multi colored_camellia">
+                <h3>multi colored_camellia</h3>
+                <p class="price">$90.00</p>
+                <button class="buy-btn" data-product="multi colored_camellia">Buy Now</button>
+            </div>
+            
+            </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</script>
+</body>
+</body>
+
+    <h2 class="section-title">ادفع الآن</h2> 
+    <section id="pay-now">
+
+    </section>
+    <form class="contact-form">
+        <input type="text" name="name" placeholder="name">
+        <button type="submit">Send Message</button><input type="email" name="email" placeholder="email" required>
+                <input type="tel" name="number" placeholder="number">
+
+    </form>
+</section>
